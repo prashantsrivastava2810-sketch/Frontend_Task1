@@ -1,0 +1,41 @@
+
+.education {
+    padding: 70px 9%;
+    background: white;
+}
+
+.education-container {
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.education-card {
+    padding: 22px;
+    border: 1px solid #e5e8f0;
+    border-left: 4px solid #3563e9;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.education-card span {
+    color: #3563e9;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.education-card h3 {
+    color: #202b45;
+    margin: 10px 0;
+}
+
+.education-card p {
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.education-card small {
+    color: #888;
+}

@@ -1,0 +1,40 @@
+
+.experience {
+    padding: 70px 9%;
+    background: white;
+}
+
+.experience-card {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    background: #f5f7ff;
+    border-left: 5px solid #3563e9;
+}
+
+.experience-card h3 {
+    color: #202b45;
+    margin-bottom: 12px;
+}
+
+.experience-card span {
+    color: #3563e9;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.experience-card p {
+    color: #777;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.award {
+    margin-top: 20px;
+    padding: 13px;
+    background: white;
+    border-radius: 7px;
+    color: #9b7015;
+    font-weight: bold;
+}
